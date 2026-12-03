@@ -42,7 +42,7 @@
           @media(max-width:760px){.nav-ext .nav-ext-txt{display:none;}}
         </style>
         <a href="https://github.com/H-IAAC/track-it" target="_blank" rel="noopener" class="nav-ext" title="View code on GitHub" aria-label="Code on GitHub"><svg viewBox="0 0 16 16" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.6 7.6 0 0 1 8 3.87c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="nav-ext-txt">Code</span></a>
-        <span class="nav-ext nav-ext--soon" title="Paper coming soon on arXiv" aria-label="Paper coming soon on arXiv"><span aria-hidden="true">📄</span><span class="nav-ext-txt">Paper</span><span class="nav-ext-soonchip">soon</span></span>
+        <a href="https://arxiv.org/abs/2612.02810" target="_blank" rel="noopener" class="nav-ext" title="Read the paper on arXiv" aria-label="Paper on arXiv"><span aria-hidden="true">📄</span><span class="nav-ext-txt">Paper</span></a>
         <!-- Language Switcher (EN default / PT) -->
         <button id="lang-toggle-btn" class="lang-toggle-btn" title="Switch Language / Mudar Idioma" aria-label="Switch Language / Mudar Idioma">
           <span class="lang-tag active" data-lang="en">EN</span>
@@ -107,9 +107,9 @@
         <a href="https://github.com/H-IAAC/track-it" target="_blank" rel="noopener" class="hx-btn hx-btn--lg">
           <span>💻 Code</span>
         </a>
-        <span class="hx-btn hx-btn--lg" style="opacity:.55;cursor:default;" title="Paper coming soon on arXiv" aria-disabled="true">
-          <span>📄 Paper · soon</span>
-        </span>
+        <a href="https://arxiv.org/abs/2612.02810" target="_blank" rel="noopener" class="hx-btn hx-btn--lg">
+          <span>📄 Paper (arXiv)</span>
+        </a>
       </div>
     </div>
   </section>
@@ -1291,12 +1291,14 @@
             </button>
           </div>
           <div class="terminal-body">
-            <pre id="bibtex-code"><code><span class="bib-tag">@article</span>{<span class="bib-key">trackit2026</span>,
-  <span class="bib-prop">title</span>     = {<span class="bib-val">Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization</span>},
-  <span class="bib-prop">author</span>    = {<span class="bib-val">Moura, Beatriz V. P. and Nunes, Marcos M. and da Luz, Gustavo P. C. P. and Sim{\~o}es, Miguel B. and Wu, Victor and Silva, Nicolas H. and Vargas, Jaime A. D. and Mu{\~n}oz, Amparo D. and Moraes, Saulo A. and Santos, Felipe A. de Paula and Grassiotto, Fabio and Rocha, Anderson and Boccato, Levy and Borin, Edson</span>},
-  <span class="bib-prop">journal</span>   = {<span class="bib-val">arXiv preprint</span>},
-  <span class="bib-prop">year</span>      = {<span class="bib-val">2026</span>},
-  <span class="bib-prop">publisher</span> = {<span class="bib-val">H.IAAC, UNICAMP, Instituto Eldorado</span>}
+            <pre id="bibtex-code"><code><span class="bib-tag">@misc</span>{<span class="bib-key">moura2026trackit</span>,
+  <span class="bib-prop">title</span>         = {<span class="bib-val">Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization</span>},
+  <span class="bib-prop">author</span>        = {<span class="bib-val">Beatriz V. P. Moura and Marcos M. Nunes and Gustavo P. C. P. da Luz and Miguel B. Simoes and Victor Wu and Nicolas H. Silva and Jaime A. D. Vargas and Amparo D. Munoz and Saulo A. Moraes and Felipe A. de Paula Santos and Fabio Grassiotto and Anderson Rocha and Levy Boccato and Edson Borin</span>},
+  <span class="bib-prop">year</span>          = {<span class="bib-val">2026</span>},
+  <span class="bib-prop">eprint</span>        = {<span class="bib-val">2612.02810</span>},
+  <span class="bib-prop">archivePrefix</span> = {<span class="bib-val">arXiv</span>},
+  <span class="bib-prop">primaryClass</span>  = {<span class="bib-val">cs.AI</span>},
+  <span class="bib-prop">url</span>           = {<span class="bib-val">https://arxiv.org/abs/2612.02810</span>}
 }</code></pre>
           </div>
         </div>
@@ -1660,7 +1662,7 @@
 
       <div class="footer-bottom">
         <div data-i18n="footer.license">© 2026 H.IAAC, UNICAMP &amp; Instituto Eldorado • Licensed under the MIT License</div>
-        <div>Research paper: <em>"Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization"</em></div>
+        <div>Research paper: <em>"Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization"</em> — <a href="https://arxiv.org/abs/2612.02810" target="_blank" rel="noopener">arXiv:2612.02810</a></div>
       </div>
     </div>
   </footer>
