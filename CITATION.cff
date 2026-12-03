@@ -5,6 +5,10 @@ type: software
 license: MIT
 repository-code: "https://github.com/H-IAAC/track-it"
 url: "https://h-iaac.github.io/track-it/"
+identifiers:
+  - type: other
+    value: "arXiv:2612.02810"
+    description: "arXiv preprint"
 authors:
   - given-names: "Beatriz V. P."
     family-names: Moura
@@ -48,3 +52,42 @@ authors:
   - given-names: Edson
     family-names: Borin
     affiliation: "H.IAAC, University of Campinas (Unicamp)"
+preferred-citation:
+  type: article
+  title: "Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization"
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.02810"
+  url: "https://arxiv.org/abs/2612.02810"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.02810"
+      description: "arXiv preprint"
+  authors:
+    - given-names: "Beatriz V. P."
+      family-names: Moura
+    - given-names: "Marcos M."
+      family-names: Nunes
+    - given-names: "Gustavo P. C. P."
+      family-names: "da Luz"
+    - given-names: "Miguel B."
+      family-names: Simoes
+    - given-names: Victor
+      family-names: Wu
+    - given-names: "Nicolas H."
+      family-names: Silva
+    - given-names: "Jaime A. D."
+      family-names: Vargas
+    - given-names: "Amparo D."
+      family-names: Munoz
+    - given-names: "Saulo A."
+      family-names: Moraes
+    - given-names: "Felipe A. de Paula"
+      family-names: Santos
+    - given-names: Fabio
+      family-names: Grassiotto
+    - given-names: Anderson
+      family-names: Rocha
+    - given-names: Levy
+      family-names: Boccato
+    - given-names: Edson
+      family-names: Borin
