@@ -7,8 +7,8 @@
 Record time-synchronized sensor and video data from multiple smartphones and build high-quality multimodal datasets for Human Activity Recognition (HAR), end to end.
 
 [![License: MIT](assets/badges/license-mit.svg)](LICENSE)
-[![Demo](assets/badges/demo.svg)](https://h-iaac.github.io/track-it/)
 [![Paper](assets/badges/paper.svg)](https://arxiv.org/abs/2612.02810)
+[![Demo](assets/badges/demo.svg)](https://h-iaac.github.io/track-it/)
 [![Python](assets/badges/python.svg)](#requirements--environment-setup)
 [![App](assets/badges/app-android.svg)](android_app/)
 
