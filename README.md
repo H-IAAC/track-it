@@ -7,12 +7,12 @@
 Record time-synchronized sensor and video data from multiple smartphones and build high-quality multimodal datasets for Human Activity Recognition (HAR), end to end.
 
 [![License: MIT](assets/badges/license-mit.svg)](LICENSE)
+[![Paper](assets/badges/paper.svg)](https://arxiv.org/abs/2612.02810)
 [![Demo](assets/badges/demo.svg)](https://h-iaac.github.io/track-it/)
-[![Paper](assets/badges/paper.svg)](#)
 [![Python](assets/badges/python.svg)](#requirements--environment-setup)
 [![App](assets/badges/app-android.svg)](android_app/)
 
-[**Demo**](https://h-iaac.github.io/track-it/) &nbsp;·&nbsp; [**Paper (soon)**](#) &nbsp;·&nbsp; [**Quickstart**](#requirements--environment-setup) &nbsp;·&nbsp; [**Data Format**](#data-format-sensor-csv-columns)
+[**Demo**](https://h-iaac.github.io/track-it/) &nbsp;·&nbsp; [**Paper (arXiv)**](https://arxiv.org/abs/2612.02810) &nbsp;·&nbsp; [**Quickstart**](#requirements--environment-setup) &nbsp;·&nbsp; [**Data Format**](#data-format-sensor-csv-columns)
 
 <br>
 
@@ -31,7 +31,7 @@ Track-It carries multimodal data end to end: synchronized collection across seve
 - **Track-It Labeler**: Multimodal time-series activity labeling interface synchronized with video playback.
 - **Track-It Viewer**: Multi-annotator inspection, visualization, and consensus consolidation interface.
 
-> **Paper:** *"Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization"*. Preprint coming soon on arXiv.
+> **Paper:** *"Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization"*. Available on arXiv: [arXiv:2612.02810](https://arxiv.org/abs/2612.02810).
 
 ---
 
